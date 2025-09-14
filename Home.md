@@ -4,7 +4,14 @@ in the folder [Firmware](https://github.com/yo8aiv/WIFI-LoRa-32-V2-charging-mod-
 
 use this web-flasher to flash your firmware [https://yo8aiv.github.io/web-flash](https://yo8aiv.github.io/web-flash)
 - flashing procedure is as usual with esp32
-use this page to configure the board via usb serial [web serial configurator](https://client.meshtastic.org/config)
+
+use this page to configure the board via usb serial [web serial configurator](https://client.meshtastic.org/config) as follows 👍 
+- click New Connection
+<img width="250" height="120" alt="image" src="https://github.com/user-attachments/assets/0ec5adda-cc28-4cdc-b2ea-2504fd331db9" />
+
+- click Serial
+
+- New device (here the browser should ask you for the com port to use)
 
 i recommend flashing the factory firmware not the fw itself.
 Cheers.
