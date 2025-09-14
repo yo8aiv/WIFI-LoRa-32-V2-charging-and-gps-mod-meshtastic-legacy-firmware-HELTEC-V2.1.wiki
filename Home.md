@@ -10,8 +10,10 @@ use this page to configure the board via usb serial [web serial configurator](ht
 <img width="250" height="120" alt="image" src="https://github.com/user-attachments/assets/0ec5adda-cc28-4cdc-b2ea-2504fd331db9" />
 
 - click Serial
+<img width="250" height="120" alt="image" src="https://github.com/user-attachments/assets/6b136db4-46f0-46ec-9996-056f9d71c102" />
 
-- New device (here the browser should ask you for the com port to use)
+
+-click  New device (here the browser should ask you for the com port to use)
 
 i recommend flashing the factory firmware not the fw itself.
 Cheers.
