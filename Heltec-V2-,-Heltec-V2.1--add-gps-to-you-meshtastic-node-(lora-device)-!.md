@@ -14,4 +14,7 @@ pins are described here for my [heltec board v2.1](https://github.com/meshtastic
 `#define GPS_RX_PIN 36`
 `#define GPS_TX_PIN 33`
 
-<img width="1700" height="600" alt="image" src="https://github.com/user-attachments/assets/78b0bafa-35e9-4dde-bc1c-d40b368d501f" />
+pins have to be invertex for this to work , example : RX to TX
+
+<img width="1516" height="734" alt="gpsmodWIFI-LoRa-32-heltecV2 1" src="https://github.com/user-attachments/assets/6afc9a76-a010-4593-a9f2-19f27187fec5" />
+ 
