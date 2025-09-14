@@ -18,3 +18,8 @@ pins have to be invertex for this to work , example : RX to TX
 
 <img width="820" height="397" alt="gpsmodWIFI-LoRa-32-heltecV2 1" src="https://github.com/user-attachments/assets/6afc9a76-a010-4593-a9f2-19f27187fec5" />
  
+and there's the result !
+<img width="893" height="321" alt="gpsmodHeltecv2" src="https://github.com/user-attachments/assets/1f55df80-d89d-47c6-a9fd-b5f9cfd1171e" />
+
+
+Good luck ... and let me know if you need some help !!
