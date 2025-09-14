@@ -7,10 +7,10 @@ use this web-flasher to flash your firmware [https://yo8aiv.github.io/web-flash]
 
 use this page to configure the board via usb serial [web serial configurator](https://client.meshtastic.org/config) as follows 👍 
 - click New Connection
-<img width="250" height="120" alt="image" src="https://github.com/user-attachments/assets/0ec5adda-cc28-4cdc-b2ea-2504fd331db9" />
+<img width="450" height="220" alt="image" src="https://github.com/user-attachments/assets/0ec5adda-cc28-4cdc-b2ea-2504fd331db9" />
 
 - click Serial
-<img width="250" height="120" alt="image" src="https://github.com/user-attachments/assets/6b136db4-46f0-46ec-9996-056f9d71c102" />
+<img width="450" height="220" alt="image" src="https://github.com/user-attachments/assets/6b136db4-46f0-46ec-9996-056f9d71c102" />
 
 
 -click  New device (here the browser should ask you for the com port to use)
