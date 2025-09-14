@@ -10,4 +10,5 @@ pins are described here for my [heltec board v2.1](https://github.com/meshtastic
 `#undef GPS_RX_PIN
 #undef GPS_TX_PIN
 #define GPS_RX_PIN 36
-#define GPS_TX_PIN 33`
+#define GPS_TX_PIN 33
+`
