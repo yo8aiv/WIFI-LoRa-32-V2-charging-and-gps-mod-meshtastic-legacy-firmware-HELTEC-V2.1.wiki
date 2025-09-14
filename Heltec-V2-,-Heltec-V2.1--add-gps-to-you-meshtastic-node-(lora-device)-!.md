@@ -16,5 +16,5 @@ pins are described here for my [heltec board v2.1](https://github.com/meshtastic
 
 pins have to be invertex for this to work , example : RX to TX
 
-<img width="1516" height="734" alt="gpsmodWIFI-LoRa-32-heltecV2 1" src="https://github.com/user-attachments/assets/6afc9a76-a010-4593-a9f2-19f27187fec5" />
+<img width="820" height="397" alt="gpsmodWIFI-LoRa-32-heltecV2 1" src="https://github.com/user-attachments/assets/6afc9a76-a010-4593-a9f2-19f27187fec5" />
  
