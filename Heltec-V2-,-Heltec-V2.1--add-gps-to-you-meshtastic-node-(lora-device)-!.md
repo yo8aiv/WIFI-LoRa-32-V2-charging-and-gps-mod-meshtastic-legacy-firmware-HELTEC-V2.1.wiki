@@ -9,10 +9,10 @@ a few tools needed and parts :
 pins to solder to in this case : 
 pins are described here for my [heltec board v2.1](https://github.com/meshtastic/firmware/blob/master/variants/esp32/heltec_v2.1/variant.h)
 
-`#undef GPS_RX_PIN`
-`#undef GPS_TX_PIN`
-`#define GPS_RX_PIN 36`
-`#define GPS_TX_PIN 33`
+>> #undef GPS_RX_PIN`
+>> #undef GPS_TX_PIN`
+>> #define GPS_RX_PIN 36`
+>> #define GPS_TX_PIN 33`
 
 _pins have to be inverted in some cases for this to work, example : RX GPS to TX device_
 
