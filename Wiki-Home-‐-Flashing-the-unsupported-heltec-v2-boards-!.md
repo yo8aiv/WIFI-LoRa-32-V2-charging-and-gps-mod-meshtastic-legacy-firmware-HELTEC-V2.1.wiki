@@ -6,7 +6,7 @@ use this web-flasher to flash your firmware [https://yo8aiv.github.io/web-flash]
 - flashing procedure is as usual with esp32
 
 After flashing :
-use this page to configure the board via usb serial [web serial configurator](https://client.meshtastic.org/config) as follows 👍 
+use this page to configure the board via usb serial(use chrome based browser if possible) [web serial configurator](https://client.meshtastic.org/config) as follows 👍 
 - click New Connection
 <img width="450" height="220" alt="image" src="https://github.com/user-attachments/assets/0ec5adda-cc28-4cdc-b2ea-2504fd331db9" />
 
