@@ -20,8 +20,8 @@ pins are described here for my [heltec board v2.1](https://github.com/meshtastic
 
 _pins have to be inverted in some cases for this to work, example : RX GPS to TX device_
 <img width="543" height="324" alt="image" src="https://github.com/user-attachments/assets/55c2bd06-39c5-4b4b-9691-cd18b51dc99f" />
-_if board doesn't boot only add 36 to RX, leeaving TX empty
-(it seems to be conflicting with something in this firmware)_
+_if board doesn't boot only add 36 to RX, leeaving TX empty_
+_(it seems to be conflicting with something in this firmware)_
 <img width="820" height="397" alt="gpsmodWIFI-LoRa-32-heltecV2 1" src="https://github.com/user-attachments/assets/6afc9a76-a010-4593-a9f2-19f27187fec5" />
  
 and there's the result !
